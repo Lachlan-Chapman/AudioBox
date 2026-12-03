@@ -1,0 +1,21 @@
+# KiCad temporary files
+*.lck
+~*.lck
+*.tmp
+
+# KiCad backups
+*-backups/
+*.bak
+*.bck
+*.kicad_sch-bak
+*.kicad_pcb-bak
+
+# Local editor settings
+*.kicad_prl
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Sub Git
+.history/.git
