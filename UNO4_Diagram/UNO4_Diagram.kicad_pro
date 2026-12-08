@@ -812,7 +812,7 @@
         "uuid": "37ca81b8-e1a3-44b0-8fd4-947c611fc2f4"
       }
     ],
-    "used_designators": "#PWR6-15,2.2K1,A1,CHNL SLCT1-9,J5-70,K1-3,MUTE1-9,R1-5,RV1-11,SW1-14",
+    "used_designators": "#PWR6-15,2.2K1-2,A1,CHNL SLCT1-10,J5-70,K1-3,MUTE1-10,R1-5,RV1-12,SW1-14",
     "variants": []
   },
   "sheets": [
