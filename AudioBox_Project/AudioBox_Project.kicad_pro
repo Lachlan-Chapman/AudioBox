@@ -729,6 +729,10 @@
       {
         "netclass": "GND",
         "pattern": "/GND"
+      },
+      {
+        "netclass": "+5V",
+        "pattern": "/+5V"
       }
     ]
   },
@@ -873,7 +877,7 @@
         "uuid": "e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
       }
     ],
-    "used_designators": "A1,C1-11,D1-11,DS1,J1-15,K1-10,R1-11,RV1-6,SW1-14,U1-2",
+    "used_designators": "#FLG1,A1,C1-12,D1-11,DS1,J1-15,K1-10,R1-14,RV1-6,SW1-14,U1-2",
     "variants": []
   },
   "sheets": [
